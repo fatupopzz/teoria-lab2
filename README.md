@@ -1,4 +1,4 @@
-Shunting Yard — lo inventó Dijkstra en 1961 para el primer compilador de ALGOL 60. Convierte una expresión de infix (como la escribimos) a postfix (como la ejecuta una máquina de pila).
+Shunting Yard - lo inventó Dijkstra en 1961 para el primer compilador de ALGOL 60. Convierte una expresión de infix (como la escribimos) a postfix (como la ejecuta una máquina de pila).
 
 Usa dos cosas: una cola de salida y una pila de operadores.
 
