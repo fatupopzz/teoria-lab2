@@ -25,18 +25,6 @@ uno en su propia branch:
 
 ---
 
-## Problema 1 — Expresiones regulares a AFD
-
-Para cada una de las ocho expresiones: construcción del AFN por el método de
-Thompson, tabla de transiciones con la cerradura épsilon, conversión a AFD por
-construcción de subconjuntos, y diagrama del autómata resultante.
-
-```bash
-git switch problema1
-```
-
----
-
 ## Problema 2 — Balanceo de expresiones
 
 Verificador de balanceo de paréntesis, corchetes y llaves usando una pila.
