@@ -20,7 +20,6 @@ uno en su propia branch:
 
 | Branch | Problema | Peso | Contenido |
 |---|---|---|---|
-| [`problema1`](../../tree/problema1) | Expresiones regulares a AFD | 25% | Procedimiento a mano en PDF |
 | [`problema2`](../../tree/problema2) | Balanceo de expresiones | 25% | `balanceo.py` |
 | [`problema3`](../../tree/problema3) | Algoritmo de Shunting Yard | 50% | `shunting_yard.py` |
 
